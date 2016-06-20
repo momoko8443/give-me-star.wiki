@@ -3,7 +3,7 @@
 
 ## 如何使用
 git clone 整个gms的工程，mock server位于项目中mock_server目录下
-
+```
 +-Root
  +-mock_server
  +--server.js   //mock server的主js，使用 node server.js运行启动服务，默认端口配在8089
@@ -15,8 +15,8 @@ git clone 整个gms的工程，mock server位于项目中mock_server目录下
  +-conf
    +-app.json        //gms项目的配置文件，包括github api的地址
    +-app_mock.json   //当NODE_ENV切换到 dev_mock 时（代码中以process.env.NODE_ENV === 'dev_mock' 为判断条件），gms就会读取这份                   
-                     //mock的项目配置，该配置指向了 8089端口的mock server
-
+                       //mock的项目配置，该配置指向了 8089端口的mock server
+```
  
   
  
